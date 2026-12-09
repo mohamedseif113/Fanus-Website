@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  
+<!-- Mirrored from netmakers.pl/orvane/project-tide.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:37 GMT -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tide Festival — Orvane</title>
+    <meta name="description" content="Tide Festival: Three days of music on the Maas, and a poster system for a whole city.">
+    <meta name="author" content="Orvane Studio">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121019">
+    <!-- SEO: replace https://netmakers.pl/orvane/ with your own address (see Documentation > SEO) -->
+    <link rel="canonical" href="project-tide.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="project-tide.html">
+    <meta property="og:title" content="Tide Festival — Orvane">
+    <meta property="og:description" content="Tide Festival: Three days of music on the Maas, and a poster system for a whole city.">
+    <meta property="og:image" content="assets/img/tide-festival.webp">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/InstrumentSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/settings.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Page transition curtain -->
+    <div class="curtain" aria-hidden="true"></div>
+
+    <!-- Custom cursor (desktop, pointer devices only) -->
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__label"></span>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Orvane, home">
+        orvane<span class="logo__dot"></span>
+      </a>
+      <p class="site-header__note">Independent design studio, Rotterdam</p>
+      <div class="site-header__actions">
+        <a class="link-line" href="contact.html">Let’s talk</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-toggle__text">Menu</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Full-screen menu with the appearance panel -->
+    <div class="menu" id="menu" hidden>
+      <div class="menu__inner">
+        <nav class="menu__nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html"><span class="menu__num">01</span>Home</a></li>
+            <li><a href="work.html" aria-current="page"><span class="menu__num">02</span>Work</a></li>
+            <li><a href="studio.html"><span class="menu__num">03</span>Studio</a></li>
+            <li><a href="services.html"><span class="menu__num">04</span>Services</a></li>
+            <li><a href="journal.html"><span class="menu__num">05</span>Journal</a></li>
+            <li><a href="contact.html"><span class="menu__num">06</span>Contact</a></li>
+          </ul>
+        </nav>
+
+        <aside class="menu__side">
+          <div class="menu__block">
+            <p class="label">Homepages</p>
+            <ul class="menu__small">
+              <li><a href="index.html">Home — Studio</a></li>
+              <li><a href="home-2.html">Home — Showcase</a></li>
+              <li><a href="home-3.html">Home — Personal</a></li>
+            </ul>
+          </div>
+
+          <div class="menu__block appearance">
+            <p class="label" id="appearance-title">Appearance</p>
+            <div class="appearance__row" role="group" aria-labelledby="theme-label">
+              <span class="appearance__name" id="theme-label">Theme</span>
+              <div class="segmented">
+                <button type="button" data-set-theme="light">Light</button>
+                <button type="button" data-set-theme="dark">Dark</button>
+                <button type="button" data-set-theme="auto">Auto</button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="accent-label">
+              <span class="appearance__name" id="accent-label">Accent</span>
+              <div class="swatches">
+                <button type="button" data-set-accent="coral" aria-label="Coral"></button>
+                <button type="button" data-set-accent="lime" aria-label="Lime"></button>
+                <button type="button" data-set-accent="lilac" aria-label="Lilac"></button>
+                <button type="button" data-set-accent="rose" aria-label="Rose"></button>
+                <button type="button" data-set-accent="aqua" aria-label="Aqua"></button>
+                <button type="button" data-set-accent="gold" aria-label="Gold"></button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="motion-label">
+              <span class="appearance__name" id="motion-label">Motion</span>
+              <div class="segmented">
+                <button type="button" data-set-motion="on">On</button>
+                <button type="button" data-set-motion="off">Reduced</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu__block">
+            <p class="label">Say hello</p>
+            <a class="link-line" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- 1. Project title and facts -->
+      <section class="project-hero" style="--p-bg: #f2d21b; --p-ink: #16131d;" data-header="dark">
+        <p class="label"><a class="link-line" href="work.html">Work</a> / 03</p>
+        <h1 class="page-title js-split">Tide Festival</h1>
+        <p class="lead project-hero__kicker" data-reveal>Three days of music on the Maas, and a poster system for a whole city.</p>
+        <dl class="facts" data-reveal>
+          <div>
+            <dt class="label">Client</dt>
+            <dd>Tide Festival, Rotterdam</dd>
+          </div>
+          <div>
+            <dt class="label">Year</dt>
+            <dd>2024</dd>
+          </div>
+          <div>
+            <dt class="label">Services</dt>
+            <dd>Campaign, Motion, Posters</dd>
+          </div>
+          <div>
+            <dt class="label">Team</dt>
+            <dd>5 people, 12 weeks</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- 2. Cover image opens up to the full width on scroll -->
+      <div class="grow" data-grow>
+        <div class="grow__frame">
+          <img src="assets/img/tide-festival.webp" srcset="assets/img/tide-festival-480.webp 480w, assets/img/tide-festival-800.webp 800w, assets/img/tide-festival.webp 1440w" sizes="100vw" width="1440" height="960" alt="A street wall covered with yellow and black Tide Festival posters, a cyclist passing" fetchpriority="high">
+        </div>
+      </div>
+
+      <!-- 3. Challenge and approach -->
+      <section class="story">
+        <div class="story__row" data-reveal>
+          <h2 class="label">(The challenge)</h2>
+          <p class="lead">A young festival on the river needed to be seen across a city full of posters. The budget allowed for paper and paste, not for billboards.</p>
+        </div>
+        <div class="story__row" data-reveal>
+          <h2 class="label">(Our approach)</h2>
+          <p class="lead">Waves and suns built from a single grid, printed in yellow and black. The same parts are pasted on walls, projected on the stage and animated for social, so every channel looks like it belongs to the same weekend.</p>
+        </div>
+      </section>
+
+      <!-- 4. Gallery -->
+      <section class="gallery" aria-label="Project images">
+        <figure class="gallery__wide" data-reveal>
+          <div class="gallery__frame">
+            <img src="assets/img/tide-stage.webp" srcset="assets/img/tide-stage-800.webp 800w, assets/img/tide-stage.webp 1440w" sizes="100vw" width="1440" height="960" alt="The Tide Festival stage at night with yellow wave and sun visuals and a crowd" data-parallax="0.1" loading="lazy">
+          </div>
+        </figure>
+        <div class="gallery__pair">
+          <figure class="gallery__tall" data-reveal>
+            <img src="assets/img/tide-merch.webp" srcset="assets/img/tide-merch-560.webp 560w, assets/img/tide-merch.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="1200" alt="Tote bags, wristbands and bandanas with the yellow and black Tide pattern" loading="lazy">
+          </figure>
+          <figure class="gallery__side" data-reveal>
+            <img src="assets/img/tide-poster.webp" srcset="assets/img/tide-poster-800.webp 800w, assets/img/tide-poster.webp 1440w" sizes="(max-width: 700px) 100vw, 55vw" width="1440" height="960" alt="A torn Tide Festival poster with a yellow sun and black waves on a brick wall" loading="lazy">
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. Colour palette -->
+      <section class="palette-block">
+        <div class="section-head">
+          <h2 class="h2 js-split">The <em>palette</em></h2>
+          <p class="label">(04) Colours</p>
+        </div>
+        <ul class="palette">
+        <li class="palette__item" style="--sw: #f2d21b;">
+          <span class="palette__name">Sun</span>
+          <span class="palette__hex">#f2d21b</span>
+        </li>
+        <li class="palette__item" style="--sw: #16131d;">
+          <span class="palette__name">Ink</span>
+          <span class="palette__hex">#16131d</span>
+        </li>
+        <li class="palette__item" style="--sw: #f5f1e6;">
+          <span class="palette__name">Paper</span>
+          <span class="palette__hex">#f5f1e6</span>
+        </li>
+        <li class="palette__item" style="--sw: #3b6fa0;">
+          <span class="palette__name">River</span>
+          <span class="palette__hex">#3b6fa0</span>
+        </li>
+        </ul>
+      </section>
+
+      <!-- 6. Client words -->
+      <section class="pull" style="--p-bg: #f2d21b; --p-ink: #16131d;" data-header="dark">
+        <blockquote class="pull__quote">
+          <p class="js-words">“The posters were stolen off the walls. We decided to take it as a compliment.”</p>
+          <footer class="label">Daan Verhoef, director</footer>
+        </blockquote>
+      </section>
+
+      <!-- 7. Results -->
+      <section class="results">
+        <div class="section-head">
+          <h2 class="h2 js-split">What <em>changed</em></h2>
+          <p class="label">(Results)</p>
+        </div>
+        <div class="numbers__stats">
+        <div class="stat">
+          <p class="stat__value">400</p>
+          <p class="stat__label">walls across Rotterdam</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value">28k</p>
+          <p class="stat__label">visitors over three days</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value">1</p>
+          <p class="stat__label">grid behind every visual</p>
+        </div>
+        </div>
+      </section>
+
+      <!-- 8. Next project -->
+      <section class="next">
+        <a class="next__link" href="project-maree.html" data-cursor="Next">
+          <span class="label">(Next project)</span>
+          <span class="next__title">Marée</span>
+          <span class="next__media">
+            <img src="assets/img/maree-perfume-wide.webp" srcset="assets/img/maree-perfume-wide-800.webp 800w, assets/img/maree-perfume-wide.webp 1440w" sizes="(max-width: 700px) 60vw, 30vw" width="1440" height="960" alt="" loading="lazy">
+          </span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Call to action and footer -->
+    <footer class="site-footer" data-header="accent">
+      <div class="cta">
+        <p class="label">(Got a project?)</p>
+        <h2 class="visually-hidden">Let’s make it loud.</h2>
+      </div>
+      <div class="cta__marquee" aria-hidden="true">
+        <div class="cta__track" data-marquee>
+          <div class="marquee__group">
+            <span>Let’s make it <em>loud.</em></span>
+            <svg class="cta__star" viewBox="0 0 100 100"><path d="M50 0l9 38 41 12-41 12-9 38-9-38L0 50l41-12z" fill="currentColor"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="cta cta--bottom">
+        <div class="cta__actions">
+          <a class="cta__mail" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          <button class="btn btn--ink js-copy" type="button" data-copy="hello@orvane.studio" data-magnetic>
+            <span>Copy e-mail</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <p class="label">Studio</p>
+          <p>Deliplein 21<br>3072 AD Rotterdam<br>The Netherlands</p>
+        </div>
+        <div>
+          <p class="label">Follow</p>
+          <!-- Replace with the addresses of your own profiles -->
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/" class="link-line" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.behance.net/" class="link-line" target="_blank" rel="noopener">Behance</a></li>
+            <li><a href="https://www.linkedin.com/" class="link-line" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Local time</p>
+          <p><span class="js-clock" data-tz="Europe/Amsterdam">--:--</span> in Rotterdam</p>
+        </div>
+        <div class="footer-grid__top">
+          <button class="link-line js-top" type="button">Back to top ↑</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Orvane Studio</p>
+        <p>Privacy · Imprint</p>
+      </div>
+    </footer>
+
+    <p class="toast" role="status" aria-live="polite"></p>
+
+    <script src="assets/vendor/lenis/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+
+<!-- Mirrored from netmakers.pl/orvane/project-tide.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:37 GMT -->
+</html>

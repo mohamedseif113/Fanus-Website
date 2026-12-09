@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  
+<!-- Mirrored from netmakers.pl/orvane/demos.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:38 GMT -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Orvane — Creative Studio & Portfolio HTML Template</title>
+    <meta name="description" content="Overview of every page of Orvane, a creative studio and portfolio HTML template with three home pages and thirteen inner pages.">
+    <meta name="author" content="Orvane Studio">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121019">
+    <!-- SEO: replace https://netmakers.pl/orvane/ with your own address (see Documentation > SEO) -->
+    <link rel="canonical" href="demos.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="demos.html">
+    <meta property="og:title" content="Orvane — Creative Studio & Portfolio HTML Template">
+    <meta property="og:description" content="Overview of every page of Orvane, a creative studio and portfolio HTML template with three home pages and thirteen inner pages.">
+    <meta property="og:image" content="assets/img/demos/index.webp">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/InstrumentSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/settings.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Page transition curtain -->
+    <div class="curtain" aria-hidden="true"></div>
+
+    <!-- Custom cursor (desktop, pointer devices only) -->
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__label"></span>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Orvane, home">
+        orvane<span class="logo__dot"></span>
+      </a>
+      <p class="site-header__note">Independent design studio, Rotterdam</p>
+      <div class="site-header__actions">
+        <a class="link-line" href="contact.html">Let’s talk</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-toggle__text">Menu</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Full-screen menu with the appearance panel -->
+    <div class="menu" id="menu" hidden>
+      <div class="menu__inner">
+        <nav class="menu__nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html"><span class="menu__num">01</span>Home</a></li>
+            <li><a href="work.html"><span class="menu__num">02</span>Work</a></li>
+            <li><a href="studio.html"><span class="menu__num">03</span>Studio</a></li>
+            <li><a href="services.html"><span class="menu__num">04</span>Services</a></li>
+            <li><a href="journal.html"><span class="menu__num">05</span>Journal</a></li>
+            <li><a href="contact.html"><span class="menu__num">06</span>Contact</a></li>
+          </ul>
+        </nav>
+
+        <aside class="menu__side">
+          <div class="menu__block">
+            <p class="label">Homepages</p>
+            <ul class="menu__small">
+              <li><a href="index.html">Home — Studio</a></li>
+              <li><a href="home-2.html">Home — Showcase</a></li>
+              <li><a href="home-3.html">Home — Personal</a></li>
+            </ul>
+          </div>
+
+          <div class="menu__block appearance">
+            <p class="label" id="appearance-title">Appearance</p>
+            <div class="appearance__row" role="group" aria-labelledby="theme-label">
+              <span class="appearance__name" id="theme-label">Theme</span>
+              <div class="segmented">
+                <button type="button" data-set-theme="light">Light</button>
+                <button type="button" data-set-theme="dark">Dark</button>
+                <button type="button" data-set-theme="auto">Auto</button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="accent-label">
+              <span class="appearance__name" id="accent-label">Accent</span>
+              <div class="swatches">
+                <button type="button" data-set-accent="coral" aria-label="Coral"></button>
+                <button type="button" data-set-accent="lime" aria-label="Lime"></button>
+                <button type="button" data-set-accent="lilac" aria-label="Lilac"></button>
+                <button type="button" data-set-accent="rose" aria-label="Rose"></button>
+                <button type="button" data-set-accent="aqua" aria-label="Aqua"></button>
+                <button type="button" data-set-accent="gold" aria-label="Gold"></button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="motion-label">
+              <span class="appearance__name" id="motion-label">Motion</span>
+              <div class="segmented">
+                <button type="button" data-set-motion="on">On</button>
+                <button type="button" data-set-motion="off">Reduced</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu__block">
+            <p class="label">Say hello</p>
+            <a class="link-line" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- 1. Title -->
+      <section class="page-hero">
+        <h1 class="page-title js-split">Orvane, a studio <em>template</em></h1>
+        <div class="page-hero__row">
+          <p class="lead" data-reveal>A creative studio and portfolio HTML template: 3 home pages, 13 inner pages, dark and light themes, six accent colours and scroll motion in plain JavaScript.</p>
+          <p class="label">(16) Pages</p>
+        </div>
+      </section>
+
+      <!-- 2. Home pages -->
+      <section class="demos" aria-label="Home pages">
+        <div class="section-head">
+          <h2 class="h2 js-split">Home <em>pages</em></h2>
+          <p class="label">(03)</p>
+        </div>
+        <div class="demos__homes">
+          <a class="demo" href="index.html" data-cursor="Open" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/index.webp" width="960" height="600" alt="Preview of Home — Studio" loading="lazy"></span>
+            <span class="demo__title">Home — Studio</span>
+            <span class="demo__text">Project reel that grows to full screen, stacking project cards, scroll-lit statement</span>
+          </a>
+          <a class="demo" href="home-2.html" data-cursor="Open" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/home-2.webp" width="960" height="600" alt="Preview of Home — Showcase" loading="lazy"></span>
+            <span class="demo__title">Home — Showcase</span>
+            <span class="demo__text">Moving project strip, full-screen showcase panels, horizontal steps</span>
+          </a>
+          <a class="demo" href="home-3.html" data-cursor="Open" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/home-3.webp" width="960" height="600" alt="Preview of Home — Personal" loading="lazy"></span>
+            <span class="demo__title">Home — Personal</span>
+            <span class="demo__text">Freelancer portfolio with a portrait that opens in slats, CV and capabilities</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. Inner pages -->
+      <section class="demos" aria-label="Inner pages">
+        <div class="section-head">
+          <h2 class="h2 js-split">Inner <em>pages</em></h2>
+          <p class="label">(13)</p>
+        </div>
+        <div class="demos__inner">
+          <a class="demo demo--small" href="work.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/work.webp" width="960" height="600" alt="Preview of the Work grid page" loading="lazy"></span>
+            <span class="demo__title">Work grid</span>
+          </a>
+          <a class="demo demo--small" href="work-list.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/work-list.webp" width="960" height="600" alt="Preview of the Work index page" loading="lazy"></span>
+            <span class="demo__title">Work index</span>
+          </a>
+          <a class="demo demo--small" href="project-kiln.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/project-kiln.webp" width="960" height="600" alt="Preview of the Project — Kiln &amp; Co. page" loading="lazy"></span>
+            <span class="demo__title">Project — Kiln &amp; Co.</span>
+          </a>
+          <a class="demo demo--small" href="project-halo.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/project-halo.webp" width="960" height="600" alt="Preview of the Project — Halo Audio page" loading="lazy"></span>
+            <span class="demo__title">Project — Halo Audio</span>
+          </a>
+          <a class="demo demo--small" href="project-tide.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/project-tide.webp" width="960" height="600" alt="Preview of the Project — Tide Festival page" loading="lazy"></span>
+            <span class="demo__title">Project — Tide Festival</span>
+          </a>
+          <a class="demo demo--small" href="project-maree.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/project-maree.webp" width="960" height="600" alt="Preview of the Project — Marée page" loading="lazy"></span>
+            <span class="demo__title">Project — Marée</span>
+          </a>
+          <a class="demo demo--small" href="project-atelier.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/project-atelier.webp" width="960" height="600" alt="Preview of the Project — Atelier Nord page" loading="lazy"></span>
+            <span class="demo__title">Project — Atelier Nord</span>
+          </a>
+          <a class="demo demo--small" href="studio.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/studio.webp" width="960" height="600" alt="Preview of the Studio page" loading="lazy"></span>
+            <span class="demo__title">Studio</span>
+          </a>
+          <a class="demo demo--small" href="services.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/services.webp" width="960" height="600" alt="Preview of the Services page" loading="lazy"></span>
+            <span class="demo__title">Services</span>
+          </a>
+          <a class="demo demo--small" href="journal.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/journal.webp" width="960" height="600" alt="Preview of the Journal page" loading="lazy"></span>
+            <span class="demo__title">Journal</span>
+          </a>
+          <a class="demo demo--small" href="journal-post.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/journal-post.webp" width="960" height="600" alt="Preview of the Journal article page" loading="lazy"></span>
+            <span class="demo__title">Journal article</span>
+          </a>
+          <a class="demo demo--small" href="contact.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/contact.webp" width="960" height="600" alt="Preview of the Contact page" loading="lazy"></span>
+            <span class="demo__title">Contact</span>
+          </a>
+          <a class="demo demo--small" href="404.html" data-reveal>
+            <span class="demo__shot"><img src="assets/img/demos/404.webp" width="960" height="600" alt="Preview of the 404 page page" loading="lazy"></span>
+            <span class="demo__title">404 page</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. Features -->
+      <section class="demos" aria-label="Features">
+        <div class="section-head">
+          <h2 class="h2 js-split">Inside the <em>box</em></h2>
+          <p class="label">(Features)</p>
+        </div>
+        <ul class="demos__features">
+          <li>Project reel in slats</li>
+          <li>Stacking project cards</li>
+          <li>Growing images</li>
+          <li>Full-screen showcase</li>
+          <li>Horizontal steps</li>
+          <li>Scroll-driven marquees</li>
+          <li>Split and scroll-lit text</li>
+          <li>Image follower</li>
+          <li>Page transitions</li>
+          <li>Custom cursor</li>
+          <li>Work filter</li>
+          <li>PHP contact form</li>
+          <li>Dark and light themes</li>
+          <li>6 accent colours</li>
+          <li>Reduced motion mode</li>
+          <li>Lenis smooth scroll (MIT)</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Call to action and footer -->
+    <footer class="site-footer" data-header="accent">
+      <div class="cta">
+        <p class="label">(Got a project?)</p>
+        <h2 class="visually-hidden">Let’s make it loud.</h2>
+      </div>
+      <div class="cta__marquee" aria-hidden="true">
+        <div class="cta__track" data-marquee>
+          <div class="marquee__group">
+            <span>Let’s make it <em>loud.</em></span>
+            <svg class="cta__star" viewBox="0 0 100 100"><path d="M50 0l9 38 41 12-41 12-9 38-9-38L0 50l41-12z" fill="currentColor"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="cta cta--bottom">
+        <div class="cta__actions">
+          <a class="cta__mail" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          <button class="btn btn--ink js-copy" type="button" data-copy="hello@orvane.studio" data-magnetic>
+            <span>Copy e-mail</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <p class="label">Studio</p>
+          <p>Deliplein 21<br>3072 AD Rotterdam<br>The Netherlands</p>
+        </div>
+        <div>
+          <p class="label">Follow</p>
+          <!-- Replace with the addresses of your own profiles -->
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/" class="link-line" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.behance.net/" class="link-line" target="_blank" rel="noopener">Behance</a></li>
+            <li><a href="https://www.linkedin.com/" class="link-line" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Local time</p>
+          <p><span class="js-clock" data-tz="Europe/Amsterdam">--:--</span> in Rotterdam</p>
+        </div>
+        <div class="footer-grid__top">
+          <button class="link-line js-top" type="button">Back to top ↑</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Orvane Studio</p>
+        <p>Privacy · Imprint</p>
+      </div>
+    </footer>
+
+    <p class="toast" role="status" aria-live="polite"></p>
+
+    <script src="assets/vendor/lenis/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+
+<!-- Mirrored from netmakers.pl/orvane/demos.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:38 GMT -->
+</html>

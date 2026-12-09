@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fanus Yazılım</title>
+  <meta name="description"
+    content="Fanus Yazılım; Bursa merkezli dijital dönüşüm, web yazılım, e-ticaret, sosyal medya ve interaktif deneyim ajansı.">
+  <meta name="author" content="Fanus Yazılım">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#121019">
+  <link rel="canonical" href="index-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="index-2.html">
+  <meta property="og:title" content="Fanus Yazılım">
+  <meta property="og:description"
+    content="E-ticaret ve sosyal medya danışmanlığı, web yazılım ve interaktif dijital deneyimler.">
+  <meta property="og:image" content="assets/img/fanus/hero/2.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/InstrumentSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/settings.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <!-- Page transition curtain -->
+  <div class="curtain" aria-hidden="true"></div>
+
+  <!-- Custom cursor (desktop, pointer devices only) -->
+  <div class="cursor" aria-hidden="true">
+    <span class="cursor__label"></span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="site-header__bar">
+      <a class="logo" href="index.html" aria-label="Fanus, home">
+        <img src="assets/img/logo-white.png" alt="Fanus">
+        <span class="logo__tag" data-i18n="nav.tagline">E-ticaret ve Sosyal Medya Danışmanlığı</span>
+      </a>
+      <p class="site-header__note" data-i18n="nav.city">Bursa</p>
+      <div class="site-header__actions">
+        <a class="link-line" href="#contact" data-i18n="nav.contact">İletişim</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-toggle__text" data-i18n="nav.menu">Menü</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-screen menu with the appearance panel -->
+  <div class="menu" id="menu" hidden>
+    <div class="menu__inner">
+      <div class="menu__block menu__lang">
+        <p class="label" data-i18n="nav.language">Dil</p>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page"><span class="menu__num">01</span><span
+                data-i18n="nav.home">Anasayfa</span></a></li>
+          <li><a href="#services"><span class="menu__num">02</span><span data-i18n="nav.services">Hizmetler</span></a>
+          </li>
+          <li><a href="#fanus-ai"><span class="menu__num">03</span><span data-i18n="nav.ai">Fanus AI</span></a></li>
+          <li><a href="#egitim"><span class="menu__num">04</span><span data-i18n="nav.training">Eğitim</span></a></li>
+          <li><a href="#about"><span class="menu__num">05</span><span data-i18n="nav.about">Hakkımızda</span></a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/gundem"><span class="menu__num">06</span><span
+                data-i18n="nav.agenda">Gündem</span></a></li>
+          <li><a href="https://www.emiraslan.com/" target="_blank" rel="noopener"><span class="menu__num">07</span><span
+                data-i18n="nav.emir">Emir Aslan</span></a></li>
+          <li><a href="#contact"><span class="menu__num">08</span><span data-i18n="nav.contact">İletişim</span></a></li>
+        </ul>
+      </nav>
+
+      <aside class="menu__side">
+        <div class="menu__block">
+          <p class="label" data-i18n="nav.ai">Fanus AI</p>
+          <ul class="menu__small">
+            <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/hologram-ai" data-i18n="foot.hologram">Hologram
+                AI</a></li>
+            <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/pazarlamaci-ai" data-i18n="foot.market">Pazarlamacı
+                AI</a></li>
+            <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/sosyal-medya-ai" data-i18n="foot.socialai">Sosyal
+                Medya AI</a></li>
+            <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/yasli-destek-ai" data-i18n="foot.senior">Yaşlı
+                Destek AI</a></li>
+          </ul>
+        </div>
+
+        <div class="menu__block appearance">
+          <p class="label" id="appearance-title" data-i18n="nav.appearance">Görünüm</p>
+          <div class="appearance__row" role="group" aria-labelledby="theme-label">
+            <span class="appearance__name" id="theme-label" data-i18n="nav.theme">Tema</span>
+            <div class="segmented">
+              <button type="button" data-set-theme="light" data-i18n="nav.light">Açık</button>
+              <button type="button" data-set-theme="dark" data-i18n="nav.dark">Koyu</button>
+              <button type="button" data-set-theme="auto" data-i18n="nav.auto">Otomatik</button>
+            </div>
+          </div>
+          <div class="appearance__row" role="group" aria-labelledby="accent-label">
+            <span class="appearance__name" id="accent-label" data-i18n="nav.accent">Vurgu</span>
+            <div class="swatches">
+              <button type="button" data-set-accent="coral" aria-label="Coral"></button>
+              <button type="button" data-set-accent="lime" aria-label="Lime"></button>
+              <button type="button" data-set-accent="lilac" aria-label="Lilac"></button>
+              <button type="button" data-set-accent="rose" aria-label="Rose"></button>
+              <button type="button" data-set-accent="aqua" aria-label="Aqua"></button>
+              <button type="button" data-set-accent="gold" aria-label="Gold"></button>
+            </div>
+          </div>
+          <div class="appearance__row" role="group" aria-labelledby="motion-label">
+            <span class="appearance__name" id="motion-label" data-i18n="nav.motion">Hareket</span>
+            <div class="segmented">
+              <button type="button" data-set-motion="on" data-i18n="nav.motionOn">Açık</button>
+              <button type="button" data-set-motion="off" data-i18n="nav.motionOff">Azaltılmış</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu__block">
+          <p class="label" data-i18n="nav.hello">Merhaba deyin</p>
+          <a class="link-line" href="mailto:info@fanusyazilim.com.tr">info@fanusyazilim.com.tr</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- 1. Hero: a project reel that opens in slats and grows to full screen on scroll -->
+    <section class="hero" data-header="hero">
+      <div class="hero__sticky">
+        <!-- Where the reel sits before scrolling (measured by main.js) -->
+        <div class="hero__slot" aria-hidden="true"></div>
+
+        <div class="reel" role="group" aria-roledescription="carousel" aria-label="Selected work"
+          data-i18n-aria="hero.reel">
+          <div class="reel__stage" data-reel>
+            <img class="reel__base" src="assets/img/fanus/hero/2.webp" width="1920" height="1080"
+              alt="Sosyal medya stratejisi toplantısı" data-i18n-alt="hero.alt" fetchpriority="high">
+            <div class="reel__slide" data-title="Dijital Dünyada İz Bırakın" data-tags="Sosyal Medya"
+              data-i18n-slide-title="hero.s1.title" data-i18n-slide-tags="hero.s1.tags"
+              data-src="assets/img/fanus/hero/2.webp"></div>
+            <div class="reel__slide" data-title="Sınırları Aşın Satışa Başlayın" data-tags="E-Ticaret"
+              data-i18n-slide-title="hero.s2.title" data-i18n-slide-tags="hero.s2.tags"
+              data-src="assets/img/fanus/hero/3.webp"></div>
+            <div class="reel__slide" data-title="Projelerinizi Dijitalde Gezin" data-tags="VR İnşaat"
+              data-i18n-slide-title="hero.s3.title" data-i18n-slide-tags="hero.s3.tags"
+              data-src="assets/img/fanus/hero/6.webp"></div>
+            <div class="reel__slide" data-title="Yapay Zeka ile Geleceği Konuşun" data-tags="Fanus AI"
+              data-i18n-slide-title="hero.s4.title" data-i18n-slide-tags="hero.s4.tags"
+              data-src="assets/img/fanus/hero/5.webp"></div>
+            <div class="reel__slide" data-type="video" data-title="Bursa’yı VR ile Keşfedin" data-tags="Bursa VR"
+              data-i18n-slide-title="hero.s5.title" data-i18n-slide-tags="hero.s5.tags"
+              data-src="assets/img/bursa-vr.mp4"></div>
+            <div class="reel__slide" data-title="Zaman Makinesi ile Geçmişe Yolculuk" data-tags="Zaman Makinesi"
+              data-i18n-slide-title="hero.s6.title" data-i18n-slide-tags="hero.s6.tags"
+              data-src="assets/img/fanus/header/zaman-makinesi.webp"></div>
+          </div>
+          <div class="reel__bar">
+            <p class="reel__now" aria-live="polite">
+              <span class="reel__index">01</span>
+              <span class="reel__title">Dijital Dünyada İz Bırakın</span>
+              <span class="reel__tags">Sosyal Medya</span>
+            </p>
+            <div class="reel__controls">
+              <span class="reel__progress" aria-hidden="true"><span></span></span>
+              <button class="reel__pause" type="button" aria-label="Pause the project reel" data-i18n-aria="hero.pause"
+                aria-pressed="false">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                  <path class="i-pause" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.2" fill="none" />
+                  <path class="i-play" d="M8 5l11 7-11 7z" fill="currentColor" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- The headline is drawn twice: ink on the page, white where it crosses the reel -->
+        <div class="hero__copy">
+          <p class="hero__status label"><span class="status-dot" aria-hidden="true"></span><span
+              data-i18n="hero.status">Bursa · 2017’den beri</span></p>
+          <h1 class="hero__title">
+            <span class="line"><span data-i18n="hero.l1">Dijital</span></span>
+            <span class="line"><span data-i18n="hero.l2">dünyada</span></span>
+            <span class="line"><span data-i18n-html="hero.l3"><em>iz</em> bırakın.</span></span>
+          </h1>
+          <p class="lead hero__lead" data-i18n="hero.lead">Markanızın sesini sosyal medyada stratejik içeriklerle
+            yükseltiyoruz.</p>
+        </div>
+        <div class="hero__copy hero__copy--over" aria-hidden="true">
+          <p class="hero__status label"><span class="status-dot"></span><span data-i18n="hero.status">Bursa · 2017’den
+              beri</span></p>
+          <p class="hero__title">
+            <span class="line"><span data-i18n="hero.l1">Dijital</span></span>
+            <span class="line"><span data-i18n="hero.l2">dünyada</span></span>
+            <span class="line"><span data-i18n-html="hero.l3"><em>iz</em> bırakın.</span></span>
+          </p>
+          <p class="lead hero__lead" data-i18n="hero.lead">Markanızın sesini sosyal medyada stratejik içeriklerle
+            yükseltiyoruz.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected work: cards stack on top of each other while scrolling -->
+    <section class="work" id="work">
+      <div class="section-head">
+        <h2 class="h2 js-split" data-i18n-html="work.title">Selected <em>work</em></h2>
+        <p class="label" data-i18n="work.count">(04) Projects, 2023–2026</p>
+      </div>
+
+      <div class="deck">
+        <article class="card card--kiln">
+          <a class="card__link" href="https://www.fanusyazilim.com.tr/yapay-zeka/hologram-ai" data-cursor="View"
+            data-i18n-cursor="work.view">
+            <div class="card__info">
+              <p class="card__count label"><span>01</span> / 04</p>
+              <h3 class="card__title" data-i18n="work.kiln.title">Hologram AI</h3>
+              <p class="card__text" data-i18n="work.kiln.text">Ürünlerinizi veya sunumlarınızı 3 boyutlu interaktif
+                hologramlarla canlandırın.</p>
+              <div class="card__foot">
+                <ul class="card__tags">
+                  <li data-i18n="work.kiln.t1">Hologram</li>
+                  <li data-i18n="work.kiln.t2">3D</li>
+                  <li data-i18n="work.kiln.t3">Fanus AI</li>
+                </ul>
+                <span class="card__year">2026</span>
+              </div>
+            </div>
+            <div class="card__media">
+              <img src="assets/img/fanus/ai/ai-hologram1.webp" sizes="(max-width: 700px) 100vw, 60vw" width="1440"
+                height="960" alt="Hologram AI" data-parallax="0.12" loading="lazy">
+              <span class="card__cta" aria-hidden="true">View case
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        </article>
+        <article class="card card--halo">
+          <a class="card__link" href="https://www.fanusyazilim.com.tr/yapay-zeka/pazarlamaci-ai" data-cursor="View"
+            data-i18n-cursor="work.view">
+            <div class="card__info">
+              <p class="card__count label"><span>02</span> / 04</p>
+              <h3 class="card__title" data-i18n="work.halo.title">Pazarlamacı AI</h3>
+              <p class="card__text" data-i18n="work.halo.text">Hedef kitlenizi analiz eden ve satış dönüşümlerini
+                artıran otonom asistan.</p>
+              <div class="card__foot">
+                <ul class="card__tags">
+                  <li data-i18n="work.halo.t1">Pazarlama</li>
+                  <li data-i18n="work.halo.t2">Satış</li>
+                  <li data-i18n="work.halo.t3">Fanus AI</li>
+                </ul>
+                <span class="card__year">2026</span>
+              </div>
+            </div>
+            <div class="card__media">
+              <img src="assets/img/fanus/ai/ai-pazarlamaci1.webp" sizes="(max-width: 700px) 100vw, 60vw" width="1440"
+                height="960" alt="Pazarlamacı AI" data-parallax="0.12" loading="lazy">
+              <span class="card__cta" aria-hidden="true">View case
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        </article>
+        <article class="card card--tide">
+          <a class="card__link" href="https://www.fanusyazilim.com.tr/yapay-zeka/sosyal-medya-ai" data-cursor="View"
+            data-i18n-cursor="work.view">
+            <div class="card__info">
+              <p class="card__count label"><span>03</span> / 04</p>
+              <h3 class="card__title" data-i18n="work.tide.title">Sosyal Medya AI</h3>
+              <p class="card__text" data-i18n="work.tide.text">İçerik üretimi ve paylaşım planlamasını sizin yerinize
+                yapan yönetici.</p>
+              <div class="card__foot">
+                <ul class="card__tags">
+                  <li data-i18n="work.tide.t1">İçerik</li>
+                  <li data-i18n="work.tide.t2">Sosyal medya</li>
+                  <li data-i18n="work.tide.t3">Fanus AI</li>
+                </ul>
+                <span class="card__year">2026</span>
+              </div>
+            </div>
+            <div class="card__media">
+              <img src="assets/img/fanus/ai/ai-social-media1.webp" sizes="(max-width: 700px) 100vw, 60vw" width="1440"
+                height="960" alt="Sosyal Medya AI" data-parallax="0.12" loading="lazy">
+              <span class="card__cta" aria-hidden="true">View case
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        </article>
+        <article class="card card--maree">
+          <a class="card__link" href="https://www.fanusyazilim.com.tr/yapay-zeka/yasli-destek-ai" data-cursor="View"
+            data-i18n-cursor="work.view">
+            <div class="card__info">
+              <p class="card__count label"><span>04</span> / 04</p>
+              <h3 class="card__title" data-i18n="work.maree.title">Yaşlı Destek AI</h3>
+              <p class="card__text" data-i18n="work.maree.text">Sağlık takibi ve günlük sohbet özellikleriyle güvenli
+                bir yol arkadaşı.</p>
+              <div class="card__foot">
+                <ul class="card__tags">
+                  <li data-i18n="work.maree.t1">Sağlık</li>
+                  <li data-i18n="work.maree.t2">Destek</li>
+                  <li data-i18n="work.maree.t3">Fanus AI</li>
+                </ul>
+                <span class="card__year">2026</span>
+              </div>
+            </div>
+            <div class="card__media">
+              <img src="assets/img/fanus/ai/ai-elderly1.webp" sizes="(max-width: 700px) 100vw, 60vw" width="1440"
+                height="960" alt="Yaşlı Destek AI" data-parallax="0.12" loading="lazy">
+              <span class="card__cta" aria-hidden="true">View case
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                  <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <div class="work__more">
+        <a class="btn" href="work.html" data-magnetic>
+          <span data-i18n="work.all">All projects</span>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+
+
+    <!-- 5. Marquee -->
+    <section class="marquee" aria-label="Disciplines" data-i18n-aria="marquee.label" data-header="invert">
+      <div class="marquee__track" data-marquee>
+        <div class="marquee__group">
+          <span data-i18n="marquee.brand">Fanus AI</span>
+          <img src="assets/img/fanus/ai/ai-hologram1.webp" width="240" height="240" alt="Fanus AI" loading="lazy">
+          <span data-i18n="marquee.digital">3D &amp; VR</span>
+          <img src="assets/img/fanus/header/vr.webp" width="240" height="240" alt="3D &amp; VR" loading="lazy">
+          <span data-i18n="marquee.motion">Zaman Makinesi</span>
+          <img src="assets/img/fanus/header/zaman-makinesi.webp" width="240" height="240" alt="Zaman Makinesi" loading="lazy">
+          <span data-i18n="marquee.spatial">360° Sanal Tur</span>
+          <img src="assets/img/fanus/header/360cekim.webp" width="240" height="240" alt="360° Sanal Tur" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Services -->
+    <section class="services services--fanus" id="services">
+      <div class="section-head">
+        <h2 class="h2 js-split" data-i18n-html="services.title">Hizmet <em>alanlarımız</em></h2>
+        <p class="label" data-i18n="services.count">(22) Kurumsal ve belediye</p>
+      </div>
+      <ol class="services__list">
+        <li class="service" data-follow="assets/img/fanus/header/web-tasarim.webp">
+          <span class="service__num label">01</span>
+          <h3 class="service__title"><a data-i18n="svc.1.t" href="https://www.fanusyazilim.com.tr/kurumsal/web">Dijital
+              Web Hizmetleri</a></h3>
+          <p class="service__text" data-i18n="svc.1.d">Web siteniz, markanızın dijitaldeki vitrini değil satış
+            temsilcisidir. Biz, sadece güzel görünen değil; güven veren, hızlı ve satışa yönlendiren web siteleri
+            tasarlıyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/social-media.webp">
+          <span class="service__num label">02</span>
+          <h3 class="service__title"><a data-i18n="svc.2.t"
+              href="https://www.fanusyazilim.com.tr/kurumsal/social-medya">Sosyal Medya Yönetimi &amp; Dijital
+              Reklam</a></h3>
+          <p class="service__text" data-i18n="svc.2.d">Sosyal medya, doğru strateji olmadan sadece görünürlük sağlar.
+            Biz, veriye dayalı planlama ve performans odaklı içeriklerle sosyal medyayı ölçülebilir bir satış kanalına
+            dönüştürüyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/e-ticaret.webp">
+          <span class="service__num label">03</span>
+          <h3 class="service__title"><a data-i18n="svc.3.t"
+              href="https://www.fanusyazilim.com.tr/kurumsal/e-ticaret">E-Ticaret Yazılım &amp; Entegrasyon
+              Çözümleri</a></h3>
+          <p class="service__text" data-i18n="svc.3.d">E-ticarette fark, yalnızca ürünle değil; hız, entegrasyon ve
+            yönetilebilirlik ile yaratılır. Biz, markaları pazaryerleri ve satış kanallarıyla tam entegre eden,
+            ölçeklenebilir ve rekabetçi e-ticaret altyapıları geliştiriyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/vr.webp">
+          <span class="service__num label">04</span>
+          <h3 class="service__title"><a data-i18n="svc.4.t" href="https://www.fanusyazilim.com.tr/kurumsal/vr">VR (Sanal
+              Gerçeklik) Yazılımları</a></h3>
+          <p class="service__text" data-i18n="svc.4.d">Sanal gerçeklik, ürün ve hizmetleri anlatmanın en etkileyici
+            yoludur. Biz, markaların müşterilerine yalnızca izlettirmediği; deneyimlettiği VR yazılımları
+            geliştiriyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/hosting.webp">
+          <span class="service__num label">05</span>
+          <h3 class="service__title"><a data-i18n="svc.5.t"
+              href="https://www.fanusyazilim.com.tr/kurumsal/hosting">Domain &amp; Hosting Yönetimi</a></h3>
+          <p class="service__text" data-i18n="svc.5.d">Web sitenizin kesintisiz, hızlı ve güvenli çalışması; doğru
+            domain ve güçlü hosting altyapısıyla mümkündür. Biz, teknik detaylarla sizi yormadan tüm süreci uçtan uca
+            yönetiyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/mobil-gelstirme.webp">
+          <span class="service__num label">06</span>
+          <h3 class="service__title"><a data-i18n="svc.6.t" href="https://www.fanusyazilim.com.tr/kurumsal/mobil">Mobil
+              Uygulama Geliştirme</a></h3>
+          <p class="service__text" data-i18n="svc.6.d">İşinizi cebinizde taşıyın. Biz, yalnızca çalışan değil; kullanıcı
+            dostu, ölçeklenebilir ve performans odaklı mobil uygulamalar geliştiriyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/seo-google.webp">
+          <span class="service__num label">07</span>
+          <h3 class="service__title"><a data-i18n="svc.7.t" href="https://www.fanusyazilim.com.tr/kurumsal/seo">Seo ve
+              Google Hizmetleri</a></h3>
+          <p class="service__text" data-i18n="svc.7.d">Web sitenizin bulunabilir olması tesadüf değildir. Biz, arama
+            motoru algoritmalarına uygun teknik altyapı ve stratejik içerik çalışmalarıyla markanızı Google’da görünür
+            ve tercih edilir hale getiriyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/360cekim.webp">
+          <span class="service__num label">08</span>
+          <h3 class="service__title"><a data-i18n="svc.8.t"
+              href="https://www.fanusyazilim.com.tr/kurumsal/360sanal">360° Sanal Tur &amp; Mekân Çekimleri</a></h3>
+          <p class="service__text" data-i18n="svc.8.d">Mekânınızı anlatmayın, gezdirin. 360° sanal tur çekimleriyle
+            ziyaretçilere, mekânınızı her açıdan gerçekçi ve etkileşimli şekilde deneyimletiyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/kurumsal.webp">
+          <span class="service__num label">09</span>
+          <h3 class="service__title"><a data-i18n="svc.9.t"
+              href="https://www.fanusyazilim.com.tr/kurumsal/kurumsal">Kurumsal Dijital &amp; Baskılı Çözümler</a></h3>
+          <p class="service__text" data-i18n="svc.9.d">Kurumların dijital ihtiyaçları standart çözümlerle karşılanamaz.
+            Biz, iş süreçlerine entegre, ölçeklenebilir ve sürdürülebilir kurumsal dijital çözümler geliştiriyoruz.</p>
+        </li>
+        <li class="service" data-follow="assets/img/fanus/header/360insaat.webp">
+          <span class="service__num label">10</span>
+          <h3 class="service__title"><a data-i18n="svc.10.t"
+              href="https://www.fanusyazilim.com.tr/kurumsal/360insaat">360 İnşaat Projeleri</a></h3>
+          <p class="service__text" data-i18n="svc.10.d">Projeleriniz henüz bitmeden müşterileriniz içinde dolaşsın.
+            İnşaat ilerleyişini ve mimari detayları interaktif bir deneyime dönüştürüyoruz.</p>
+        </li>
+
+      </ol>
+      <div class="follower" aria-hidden="true"><img src="assets/img/fanus/header/web-tasarim.webp" width="720"
+          height="900" alt=""></div>
+    </section>
+
+    <!-- 6b. Interactive 3D Play Area -->
+    <section class="play-section" aria-labelledby="play-heading">
+      <div class="section-head">
+        <h2 class="section-head__title" id="play-heading" data-i18n-html="play.title">Fanus <em>3D Dünyası</em></h2>
+        <p class="section-head__count label" data-i18n="play.count">(Etkileşimli Deneyim)</p>
+      </div>
+      <p class="play-section__lead" data-i18n="play.lead">Hizmetlerimizi, Zaman Makinesi ve Akıllı Bank çözümlerimizi 3 boyutlu alanda keşfedin.</p>
+
+      <div id="play">
+        <button id="play-start" type="button">
+          <span class="play-start__badge" data-i18n="play.start">▶ Oynamak için tıklayın — Fanus 3D</span>
+          <span class="play-start__hint" data-i18n="play.hint">Yön tuşları ile gezinin · Tam ekran destekli</span>
+        </button>
+        <iframe id="play-frame" title="Fanus 3D Oyun Alanı" data-i18n-aria="play.frameTitle" allow="fullscreen; autoplay" loading="lazy"></iframe>
+
+        <div class="play-mobile">
+          <video class="play-mobile__video" src="assets/img/bursa-vr.mp4" muted loop playsinline autoplay aria-hidden="true"></video>
+          <div class="play-mobile__overlay">
+            <a class="btn" href="play/index.html" target="_blank" rel="noopener">
+              <span data-i18n="play.openMobile">3D Deneyimi Aç</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        (function () {
+          var btn = document.getElementById('play-start');
+          var frame = document.getElementById('play-frame');
+          if (!btn || !frame) return;
+          btn.addEventListener('click', function () {
+            frame.src = 'play/index.html';
+            btn.remove();
+            frame.focus();
+          });
+        })();
+      </script>
+    </section>
+
+    <!-- 7. Numbers and recognition -->
+    <section class="numbers">
+      <div class="numbers__stats">
+        <div class="stat">
+          <p class="stat__value"><span data-count="12">12</span></p>
+          <p class="stat__label" data-i18n="stats.years">Years of independent practice</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value"><span data-count="140">140</span>+</p>
+          <p class="stat__label" data-i18n="stats.projects">Projects shipped for 90 clients</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value"><span data-count="31">31</span></p>
+          <p class="stat__label" data-i18n="stats.awards">Design awards and mentions</p>
+        </div>
+      </div>
+
+
+    </section>
+
+    <!-- 8. News -->
+    <section class="news" id="news" aria-labelledby="news-heading">
+      <div class="section-head">
+        <h2 class="section-head__title" id="news-heading" data-i18n-html="news.title">Haberler &amp; <em>Basın</em></h2>
+        <p class="section-head__count label" data-i18n="news.count">(03) Güncel</p>
+      </div>
+      <div class="news__grid">
+        <article class="news-card">
+          <a class="news-card__link" href="https://www.fanusyazilim.com.tr/belediye/zaman-makinesi" target="_blank" rel="noopener">
+            <div class="news-card__media">
+              <img src="assets/img/fanus/header/zaman-makinesi.webp" width="720" height="480" alt="Zaman Makinesi Projesi" loading="lazy">
+            </div>
+            <div class="news-card__body">
+              <p class="news-card__meta label"><span data-i18n="news.n1.cat">Proje</span> · <span>2026</span></p>
+              <h3 class="news-card__title" data-i18n="news.n1.title">Bursa VR Müzesi ve Zaman Makinesi ile Tarihi Dijitale Taşıyoruz</h3>
+              <p class="news-card__text" data-i18n="news.n1.text">Ziyaretçilere sanal gerçeklik gözlüğüyle Bursa’nın tarihi sokaklarını ve yüzyıllık hikayelerini interaktif olarak deneyimleme imkânı sunuyoruz.</p>
+            </div>
+          </a>
+        </article>
+        <article class="news-card">
+          <a class="news-card__link" href="https://www.fanusyazilim.com.tr/yapay-zeka/hologram-ai" target="_blank" rel="noopener">
+            <div class="news-card__media">
+              <img src="assets/img/fanus/ai/ai-hologram1.webp" width="720" height="480" alt="Fanus AI Çözümleri" loading="lazy">
+            </div>
+            <div class="news-card__body">
+              <p class="news-card__meta label"><span data-i18n="news.n2.cat">Şirket Haberi</span> · <span>2026</span></p>
+              <h3 class="news-card__title" data-i18n="news.n2.title">Fanus AI Ekosistemi: Hologram AI ve Mobil Yapay Zeka Çözümleri Yayında</h3>
+              <p class="news-card__text" data-i18n="news.n2.text">Kurumsal firmalar ve belediyeler için geliştirdiğimiz yeni nesil yapay zeka asistanları ve 3D hologram sistemleri kullanıma sunuldu.</p>
+            </div>
+          </a>
+        </article>
+        <article class="news-card">
+          <a class="news-card__link" href="https://www.fanusyazilim.com.tr/belediye/akilli-bank" target="_blank" rel="noopener">
+            <div class="news-card__media">
+              <img src="assets/img/fanus/header/akilli-bank.webp" width="720" height="480" alt="Akıllı Bank ve Şehir Rehberi" loading="lazy">
+            </div>
+            <div class="news-card__body">
+              <p class="news-card__meta label"><span data-i18n="news.n3.cat">Basında Biz</span> · <span>2026</span></p>
+              <h3 class="news-card__title" data-i18n="news.n3.title">Akıllı Kent Mobilyaları ve Hikâyeci Şehir Rehberi Yerel Basında</h3>
+              <p class="news-card__text" data-i18n="news.n3.text">Parklarda ve meydanlarda vatandaşları şehrin kültürel mirasıyla buluşturan Akıllı Bank projemiz basın kuruluşlarında geniş yer buldu.</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. Location -->
+    <section class="location" id="location" aria-labelledby="location-heading">
+      <div class="section-head">
+        <h2 class="section-head__title" id="location-heading" data-i18n-html="location.title">Konumumuz <em>Bursa</em></h2>
+        <p class="section-head__count label" data-i18n="location.count">(Merkez Ofis)</p>
+      </div>
+      <div class="location__wrap">
+        <div class="location__info">
+          <p class="label" data-i18n="location.office">Fanus Yazılım · Osmangazi</p>
+          <h3 class="location__address" data-i18n-html="footer.address">Nalbantoğlu 2. Bademli Sk. No:7/3<br>Osmangazi / Bursa</h3>
+          <p class="location__note" data-i18n="location.note">Projeniz, kurumsal dönüşüm veya belediye çözümlerimiz hakkında görüşmek için ofisimizi ziyaret edebilir ya da bizimle iletişime geçebilirsiniz.</p>
+          <div class="location__actions">
+            <a class="btn" href="https://maps.google.com/?q=Nalbanto%C4%9Flu+2.+Bademli+Sk.+No%3A7%2F3+Osmangazi+Bursa" target="_blank" rel="noopener">
+              <span data-i18n="location.directions">Yol Tarifi Al</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </a>
+            <a class="link-line" href="tel:+905454624712">0545 462 47 12</a>
+          </div>
+        </div>
+        <div class="location__map">
+          <iframe
+            title="Fanus Yazılım Konumu"
+            data-i18n-aria="location.mapTitle"
+            src="https://maps.google.com/maps?q=Nalbantoglu+2.+Bademli+Sk.+No:7/3+Osmangazi+Bursa&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Call to action and footer -->
+  <footer class="site-footer" id="contact" data-header="accent">
+    <div class="footer-about" id="about">
+      <div class="footer-about__brand">
+        <p class="label" data-i18n="footer.brand">(Fanus Yazılım)</p>
+        <img src="assets/img/logo-white.png" alt="Fanus Yazılım" width="220" height="55">
+      </div>
+      <p data-i18n="footer.about">Fanus Yazılım; 2017'den bu yana Bursa merkezli olarak kurumsal firmalara ve kamu
+        kurumlarına dijital dönüşüm, web yazılım ve interaktif deneyim çözümleri sunan profesyonel bir teknoloji
+        ajansıdır. Kurulduğumuz günden bu yana, teknolojiyi yalnızca bir araç olarak değil, markaların hedeflerine
+        ulaşmasını sağlayan stratejik bir güç olarak görüyoruz. Gelişen web teknolojilerini, yenilikçi tasarım anlayışı
+        ve güçlü altyapı hizmetleriyle birleştirerek, iş ortaklarımızın dijital dünyada sürdürülebilir başarılar elde
+        etmesini sağlıyoruz.</p>
+    </div>
+
+    <div class="footer-grid">
+      <div>
+        <p class="label" data-i18n="footer.corp">Kurumsal Hizmetler</p>
+        <ul class="footer-links">
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/web" data-i18n="foot.web">Web Tasarım &amp; Yazılım</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/social-medya" data-i18n="foot.social">Sosyal Medya
+              Yönetimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/e-ticaret" data-i18n="foot.shop">E-Ticaret</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/vr" data-i18n="foot.vr">VR Sanal</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/hosting" data-i18n="foot.host">Domain &amp; Hosting</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/mobil" data-i18n="foot.app">Mobil Uygulama
+              Geliştirme</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/seo" data-i18n="foot.seo">Seo &amp; Google Analizi</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/kurumsal" data-i18n="foot.corp">Kurumsal Dijital</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/360sanal" data-i18n="foot.tour">360 Sanal Tur</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/360insaat" data-i18n="foot.build">360 İnşaat
+              Projeleri</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/kurumsal/3d" data-i18n="foot.config">3D Konfigüratör</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label" data-i18n="footer.muni">Belediye Hizmetleri</p>
+        <ul class="footer-links">
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/zaman-makinesi" data-i18n="foot.time">Zaman Makinesi</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/360cekim" data-i18n="foot.shot">360 Çekim</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/sehir-rehberi" data-i18n="foot.guide">Şehir Rehberi</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/akilli-bank" data-i18n="foot.bench">Akıllı Bank</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/akilli-muze" data-i18n="foot.museum">Akıllı Müze</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/robotik-kodlama" data-i18n="foot.robot">Robotik
+              Kodlama</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/toplu-sms" data-i18n="foot.sms">Toplu SMS</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/belediye-altyapisi" data-i18n="foot.site">Belediye Site
+              Altyapisi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/ag-sistemleri" data-i18n="foot.net">Ağ Sistemleri</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/vr-sanal" data-i18n="foot.vr">VR Sanal</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/belediye/hibe" data-i18n="foot.grant">Hibe &amp; Arge</a></li>
+        </ul>
+      </div>
+      <div id="fanus-ai">
+        <p class="label">Fanus AI</p>
+        <ul class="footer-links">
+          <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/hologram-ai" data-i18n="foot.hologram">Hologram AI</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/pazarlamaci-ai" data-i18n="foot.market">Pazarlamacı
+              AI</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/sosyal-medya-ai" data-i18n="foot.socialai">Sosyal
+              Medya AI</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/yapay-zeka/yasli-destek-ai" data-i18n="foot.senior">Yaşlı Destek
+              AI</a></li>
+        </ul>
+      </div>
+      <div id="egitim">
+        <p class="label" data-i18n="footer.edu">Eğitimlerimiz</p>
+        <ul class="footer-links footer-links--cols">
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/web-gelistirme-egitimi" data-i18n="edu.web">Web Geliştirme
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/mobil-uygulama-egitimi" data-i18n="edu.app">Mobil Uygulama
+              Geliştirme Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/unity-egitimi" data-i18n="edu.unity">Unity Eğitimi</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/robotik-kodlama-egitimi" data-i18n="edu.robot">Robotik
+              Kodlama Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/photoshop-egitimi" data-i18n="edu.ps">Adobe Photoshop
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/premiere-egitimi" data-i18n="edu.pr">Adobe Premiere
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/after-effects-egitimi" data-i18n="edu.ae">Adobe After
+              Effects Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/illustrator-egitimi" data-i18n="edu.ai">Adobe Illustrator
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/blender-egitimi" data-i18n="edu.blender">Blender
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/sketchup-egitimi" data-i18n="edu.sketch">SketchUp
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/autocad-egitimi" data-i18n="edu.cad">AutoCAD Eğitimi</a>
+          </li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/3dsmax-egitimi" data-i18n="edu.max">3ds MAX</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/facebook-ads-egitimi" data-i18n="edu.fb">Facebook Ads
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/whatsapp-ads-egitimi" data-i18n="edu.wa">Whatsapp Ads
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/instagram-ads-egitimi" data-i18n="edu.ig">Instagram Ads
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/sosyal-medya-yonetimi" data-i18n="edu.sm">Sosyal Medya
+              Yönetimi Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/google-ads-egitimi" data-i18n="edu.ads">Google ADS
+              Eğitimi</a></li>
+          <li><a href="https://www.fanusyazilim.com.tr/egitim/seo-egitimi" data-i18n="edu.seo">SEO Eğitimi</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-refs" aria-label="Referanslar" data-i18n-aria="footer.refs">
+      <img src="assets/img/fanus/footer/ref1.png" alt="Referans 1" width="160" height="48">
+      <img src="assets/img/fanus/footer/ref2.png" alt="Referans 2" width="160" height="48">
+      <img src="assets/img/fanus/footer/ref3.jpg" alt="Referans 3" width="160" height="48">
+      <img src="assets/img/fanus/footer/ref4.png" alt="Referans 4" width="80" height="48">
+      <img src="assets/img/fanus/footer/ref5.png" alt="Referans 5" width="80" height="48">
+      <img src="assets/img/fanus/footer/ref6.png" alt="Referans 6" width="140" height="36">
+      <img src="assets/img/fanus/footer/ref7.png" alt="Referans 7" width="48" height="48">
+    </div>
+
+    <div class="footer-contact">
+      <div>
+        <p class="label" data-i18n="footer.visit">Bizi ziyaret edin</p>
+        <p data-i18n-html="footer.address">Nalbantoğlu 2. Bademli Sk. No:7/3<br>Osmangazi / Bursa</p>
+        <p><span class="js-clock" data-tz="Europe/Istanbul">--:--</span> <span data-i18n="footer.city">Bursa</span></p>
+      </div>
+      <div>
+        <p class="label" data-i18n="footer.reach">İletişime geçin</p>
+        <ul class="footer-links">
+          <li><a href="tel:+905454624712" data-i18n="footer.call">Hemen Ara · 0545 462 47 12</a></li>
+          <li><a href="https://wa.me/905454624712" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:info@fanusyazilim.com.tr" data-i18n="footer.mail">E-Posta</a></li>
+        </ul>
+      </div>
+      <div class="footer-grid__top">
+        <button class="link-line js-top" type="button" data-i18n="footer.top">Yukarı çık ↑</button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p data-i18n="footer.rights">© 2026 Fanus Yazılım</p>
+      <p data-i18n="footer.tagline">E-ticaret ve Sosyal Medya Danışmanlığı</p>
+    </div>
+  </footer>
+
+  <p class="toast" role="status" aria-live="polite"></p>
+
+  <!-- Fixed Social Media Dock -->
+  <nav class="social-dock" aria-label="Fanus Yazılım Sosyal Medya">
+    <a class="social-dock__item" href="https://www.fanusyazilim.com.tr/" target="_blank" rel="noopener"
+      aria-label="Fanus Yazılım Web Sitesi" style="--social-color: #ff5a36;">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3.6 9h16.8M3.6 15h16.8"/>
+        <path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+      </svg>
+      <span class="social-dock__tip">fanusyazilim.com.tr</span>
+    </a>
+    <a class="social-dock__item" href="https://www.fanusyazilim.com.tr/kurumsal/social-medya" target="_blank" rel="noopener"
+      aria-label="Instagram · Sosyal Medya" style="--social-color: #e1306c;">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="social-dock__tip">Instagram</span>
+    </a>
+    <a class="social-dock__item" href="https://www.fanusyazilim.com.tr/kurumsal/kurumsal" target="_blank" rel="noopener"
+      aria-label="LinkedIn · Kurumsal" style="--social-color: #0a66c2;">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="3"/>
+        <path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/>
+      </svg>
+      <span class="social-dock__tip">LinkedIn</span>
+    </a>
+    <a class="social-dock__item" href="https://www.fanusyazilim.com.tr/kurumsal/vr" target="_blank" rel="noopener"
+      aria-label="YouTube · Fanus VR" style="--social-color: #ff0000;">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2.5" y="5.5" width="19" height="13" rx="4"/>
+        <path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="social-dock__tip">YouTube</span>
+    </a>
+    <a class="social-dock__item" href="https://wa.me/905454624712" target="_blank" rel="noopener"
+      aria-label="WhatsApp" style="--social-color: #25d366;">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/>
+        <path d="M9.5 9.5c.3 1.8 2.2 3.7 4 4l1.3-1.1a.8.8 0 0 1 .9-.1l1.5.8"/>
+      </svg>
+      <span class="social-dock__tip">WhatsApp</span>
+    </a>
+    <a class="social-dock__item" href="mailto:info@fanusyazilim.com.tr"
+      aria-label="E-Posta" style="--social-color: #f2a93b;">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2.5"/>
+        <path d="M3.5 7l8.5 6 8.5-6"/>
+      </svg>
+      <span class="social-dock__tip">info@fanusyazilim.com.tr</span>
+    </a>
+  </nav>
+
+  <script src="assets/vendor/lenis/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/i18n.js"></script>
+</body>
+
+<!-- Mirrored from netmakers.pl/orvane/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:25 GMT -->
+
+</html>

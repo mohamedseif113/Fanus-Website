@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  
+<!-- Mirrored from netmakers.pl/orvane/home-2.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:35 GMT -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Orvane — Showcase</title>
+    <meta name="description" content="Selected projects by Orvane, an independent design studio in Rotterdam, shown one full screen at a time.">
+    <meta name="author" content="Orvane Studio">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121019">
+    <!-- SEO: replace https://netmakers.pl/orvane/ with your own address (see Documentation > SEO) -->
+    <link rel="canonical" href="home-2.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="home-2.html">
+    <meta property="og:title" content="Orvane — Showcase">
+    <meta property="og:description" content="Selected projects by Orvane, an independent design studio in Rotterdam, shown one full screen at a time.">
+    <meta property="og:image" content="assets/img/halo-audio-wide.webp">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/InstrumentSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/settings.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Page transition curtain -->
+    <div class="curtain" aria-hidden="true"></div>
+
+    <!-- Custom cursor (desktop, pointer devices only) -->
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__label"></span>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Orvane, home">
+        orvane<span class="logo__dot"></span>
+      </a>
+      <p class="site-header__note">Independent design studio, Rotterdam</p>
+      <div class="site-header__actions">
+        <a class="link-line" href="contact.html">Let’s talk</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-toggle__text">Menu</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Full-screen menu with the appearance panel -->
+    <div class="menu" id="menu" hidden>
+      <div class="menu__inner">
+        <nav class="menu__nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html" aria-current="page"><span class="menu__num">01</span>Home</a></li>
+            <li><a href="work.html"><span class="menu__num">02</span>Work</a></li>
+            <li><a href="studio.html"><span class="menu__num">03</span>Studio</a></li>
+            <li><a href="services.html"><span class="menu__num">04</span>Services</a></li>
+            <li><a href="journal.html"><span class="menu__num">05</span>Journal</a></li>
+            <li><a href="contact.html"><span class="menu__num">06</span>Contact</a></li>
+          </ul>
+        </nav>
+
+        <aside class="menu__side">
+          <div class="menu__block">
+            <p class="label">Homepages</p>
+            <ul class="menu__small">
+              <li><a href="index.html">Home — Studio</a></li>
+              <li><a href="home-2.html" aria-current="page">Home — Showcase</a></li>
+              <li><a href="home-3.html">Home — Personal</a></li>
+            </ul>
+          </div>
+
+          <div class="menu__block appearance">
+            <p class="label" id="appearance-title">Appearance</p>
+            <div class="appearance__row" role="group" aria-labelledby="theme-label">
+              <span class="appearance__name" id="theme-label">Theme</span>
+              <div class="segmented">
+                <button type="button" data-set-theme="light">Light</button>
+                <button type="button" data-set-theme="dark">Dark</button>
+                <button type="button" data-set-theme="auto">Auto</button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="accent-label">
+              <span class="appearance__name" id="accent-label">Accent</span>
+              <div class="swatches">
+                <button type="button" data-set-accent="coral" aria-label="Coral"></button>
+                <button type="button" data-set-accent="lime" aria-label="Lime"></button>
+                <button type="button" data-set-accent="lilac" aria-label="Lilac"></button>
+                <button type="button" data-set-accent="rose" aria-label="Rose"></button>
+                <button type="button" data-set-accent="aqua" aria-label="Aqua"></button>
+                <button type="button" data-set-accent="gold" aria-label="Gold"></button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="motion-label">
+              <span class="appearance__name" id="motion-label">Motion</span>
+              <div class="segmented">
+                <button type="button" data-set-motion="on">On</button>
+                <button type="button" data-set-motion="off">Reduced</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu__block">
+            <p class="label">Say hello</p>
+            <a class="link-line" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- 1. Hero: headline and a moving strip of projects -->
+      <section class="sc-hero">
+        <div class="sc-hero__top">
+          <h1 class="page-title js-split">Work that <em>won’t</em> sit still</h1>
+          <p class="lead" data-reveal>Five recent projects by Orvane, a studio for identity, digital and motion in Rotterdam. Scroll to see each one full screen.</p>
+        </div>
+        <div class="strip" data-marquee>
+          <div class="strip__group">
+            <a class="strip__item" href="project-kiln.html">
+              <img src="assets/img/kiln-wrap-560.webp" width="560" height="700" alt="Kiln &amp; Co. wrapping paper with an orange hourglass pattern" fetchpriority="high">
+              <span>Kiln &amp; Co.</span>
+            </a>
+            <a class="strip__item" href="project-halo.html">
+              <img src="assets/img/halo-detail-560.webp" width="560" height="700" alt="Brass hinge of green Halo headphones">
+              <span>Halo Audio</span>
+            </a>
+            <a class="strip__item" href="project-tide.html">
+              <img src="assets/img/tide-merch-560.webp" width="560" height="700" alt="Tide Festival tote bags and bandanas">
+              <span>Tide Festival</span>
+            </a>
+            <a class="strip__item" href="project-maree.html">
+              <img src="assets/img/maree-dunes-560.webp" width="560" height="700" alt="A Marée perfume bottle held above the dunes">
+              <span>Marée</span>
+            </a>
+            <a class="strip__item" href="project-atelier.html">
+              <img src="assets/img/atelier-corridor-560.webp" width="560" height="700" alt="A hotel corridor with painted orange arrows">
+              <span>Atelier Nord</span>
+            </a>
+            <a class="strip__item" href="project-halo.html">
+              <img src="assets/img/halo-audio-560.webp" width="560" height="840" alt="Green Halo headphones on travertine">
+              <span>Halo Audio</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Showcase: every project opens to the full screen -->
+      <section class="show" aria-label="Featured projects">
+        <article class="show__panel" data-header="light">
+          <div class="show__sticky">
+            <p class="show__count label" aria-hidden="true">01 / 05</p>
+            <div class="show__media">
+              <img src="assets/img/tide-festival.webp" srcset="assets/img/tide-festival-800.webp 800w, assets/img/tide-festival.webp 1440w" sizes="100vw" width="1440" height="960" alt="A street wall covered with yellow and black Tide Festival posters" loading="lazy">
+            </div>
+            <div class="show__info">
+              <div>
+                <p class="label">Campaign, Motion — 2024</p>
+                <h2 class="show__title">Tide Festival</h2>
+              </div>
+              <div class="show__side">
+                <p>A poster system of waves and suns, pasted on 400 walls across the city.</p>
+                <a class="btn btn--light" href="project-tide.html" data-magnetic><span>View case</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="show__panel" data-header="light">
+          <div class="show__sticky">
+            <p class="show__count label" aria-hidden="true">02 / 05</p>
+            <div class="show__media">
+              <img src="assets/img/kiln-cups.webp" srcset="assets/img/kiln-cups-800.webp 800w, assets/img/kiln-cups.webp 1440w" sizes="100vw" width="1440" height="960" alt="Speckled Kiln &amp; Co. cups on an oak shelf" loading="lazy">
+            </div>
+            <div class="show__info">
+              <div>
+                <p class="label">Identity, Packaging — 2026</p>
+                <h2 class="show__title">Kiln &amp; Co.</h2>
+              </div>
+              <div class="show__side">
+                <p>An hourglass drawn from a kiln flame, printed in one colour on raw board.</p>
+                <a class="btn btn--light" href="project-kiln.html" data-magnetic><span>View case</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="show__panel" data-header="light">
+          <div class="show__sticky">
+            <p class="show__count label" aria-hidden="true">03 / 05</p>
+            <div class="show__media">
+              <img src="assets/img/halo-train.webp" srcset="assets/img/halo-train-800.webp 800w, assets/img/halo-train.webp 1440w" sizes="100vw" width="1440" height="960" alt="A woman wearing green Halo headphones on a train at sunset" loading="lazy">
+            </div>
+            <div class="show__info">
+              <div>
+                <p class="label">Product launch, Website — 2025</p>
+                <h2 class="show__title">Halo Audio</h2>
+              </div>
+              <div class="show__side">
+                <p>A quiet launch for headphones made to last ten years.</p>
+                <a class="btn btn--light" href="project-halo.html" data-magnetic><span>View case</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="show__panel" data-header="light">
+          <div class="show__sticky">
+            <p class="show__count label" aria-hidden="true">04 / 05</p>
+            <div class="show__media">
+              <img src="assets/img/maree-boxes.webp" srcset="assets/img/maree-boxes-800.webp 800w, assets/img/maree-boxes.webp 1440w" sizes="100vw" width="1440" height="960" alt="Plum Marée perfume boxes with an embossed wave" loading="lazy">
+            </div>
+            <div class="show__info">
+              <div>
+                <p class="label">Packaging, E-commerce — 2023</p>
+                <h2 class="show__title">Marée</h2>
+              </div>
+              <div class="show__side">
+                <p>A perfume house that smells like a walk on the beach in October.</p>
+                <a class="btn btn--light" href="project-maree.html" data-magnetic><span>View case</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="show__panel" data-header="light">
+          <div class="show__sticky">
+            <p class="show__count label" aria-hidden="true">05 / 05</p>
+            <div class="show__media">
+              <img src="assets/img/atelier-room.webp" srcset="assets/img/atelier-room-800.webp 800w, assets/img/atelier-room.webp 1440w" sizes="100vw" width="1440" height="960" alt="A hotel room with an orange sun and arrow painted on a green wall" loading="lazy">
+            </div>
+            <div class="show__info">
+              <div>
+                <p class="label">Wayfinding, Interiors — 2023</p>
+                <h2 class="show__title">Atelier Nord</h2>
+              </div>
+              <div class="show__side">
+                <p>Big painted shapes instead of small signs, for three hotels.</p>
+                <a class="btn btn--light" href="project-atelier.html" data-magnetic><span>View case</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 3. Statement -->
+      <section class="statement">
+        <p class="label">(The studio)</p>
+        <p class="statement__text js-words">Twelve designers, writers and developers who believe a brand should be <em>felt</em> before it is understood. We work with a few clients a year, and we work with them properly.</p>
+        <a class="link-line" href="studio.html">About Orvane</a>
+      </section>
+
+      <!-- 4. Process: steps slide sideways while scrolling -->
+      <section class="hscroll" aria-label="How we work">
+        <div class="hscroll__sticky">
+          <div class="section-head">
+            <h2 class="h2 js-split">From first call to <em>launch</em></h2>
+            <p class="label">(05) Steps</p>
+          </div>
+          <ol class="hscroll__track">
+            <li class="step">
+              <span class="step__num" aria-hidden="true">1</span>
+              <h3 class="step__title">Listen</h3>
+              <p class="step__text">Interviews, research and one page of plain words we all agree on.</p>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">2</span>
+              <h3 class="step__title">Sketch</h3>
+              <p class="step__text">Three routes on paper, pushed far enough to see where each one breaks.</p>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">3</span>
+              <h3 class="step__title">Build</h3>
+              <p class="step__text">The chosen idea goes everywhere: logo, type, website, packaging, film.</p>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">4</span>
+              <h3 class="step__title">Launch</h3>
+              <p class="step__text">Printers, developers and the social team get the same files on the same day.</p>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">5</span>
+              <h3 class="step__title">Look after</h3>
+              <p class="step__text">Guidelines, templates and a check-in each quarter as your team grows.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 5. Archive list -->
+      <section class="index" aria-label="Project archive">
+        <div class="section-head">
+          <h2 class="h2 js-split">The <em>archive</em></h2>
+          <a class="link-line" href="work.html">See all work</a>
+        </div>
+        <ul class="index-list">
+          <li data-follow="assets/img/kiln-ceramics.webp">
+            <a href="project-kiln.html">
+              <span class="index-list__num">01</span>
+              <span class="index-list__name">Kiln &amp; Co.</span>
+              <span class="index-list__services">Identity, Packaging, Print</span>
+              <span class="index-list__year">2026</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/halo-audio.webp">
+            <a href="project-halo.html">
+              <span class="index-list__num">02</span>
+              <span class="index-list__name">Halo Audio</span>
+              <span class="index-list__services">Product launch, Art direction, Website</span>
+              <span class="index-list__year">2025</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/tide-merch.webp">
+            <a href="project-tide.html">
+              <span class="index-list__num">03</span>
+              <span class="index-list__name">Tide Festival</span>
+              <span class="index-list__services">Campaign, Motion, Posters</span>
+              <span class="index-list__year">2024</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/maree-perfume-wide.webp">
+            <a href="project-maree.html">
+              <span class="index-list__num">04</span>
+              <span class="index-list__name">Marée</span>
+              <span class="index-list__services">Packaging, E-commerce, Copy</span>
+              <span class="index-list__year">2023</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/atelier-hotel.webp">
+            <a href="project-atelier.html">
+              <span class="index-list__num">05</span>
+              <span class="index-list__name">Atelier Nord</span>
+              <span class="index-list__services">Wayfinding, Interiors, Signage</span>
+              <span class="index-list__year">2023</span>
+            </a>
+          </li>
+        </ul>
+        <div class="follower" aria-hidden="true"><img src="assets/img/kiln-ceramics.webp" width="720" height="900" alt=""></div>
+      </section>
+
+      <!-- 6. Clients -->
+      <section class="clients" aria-label="Clients">
+        <div class="section-head">
+          <h2 class="h2 js-split">Good <em>company</em></h2>
+          <p class="label">(12) Clients since 2014</p>
+        </div>
+        <ul class="clients__grid">
+          <li>Kiln &amp; Co.</li>
+          <li>Halo Audio</li>
+          <li>Tide Festival</li>
+          <li>Marée</li>
+          <li>Atelier Nord</li>
+          <li>Havenlicht</li>
+          <li>Noord Bakery</li>
+          <li>Fietsfabriek</li>
+          <li>Studio Duin</li>
+          <li>Kade Records</li>
+          <li>Vos &amp; Veen</li>
+          <li>Polder Oil</li>
+        </ul>
+      </section>
+
+      <!-- 7. Testimonials -->
+      <section class="quotes" aria-roledescription="carousel" aria-label="What clients say">
+        <div class="quotes__media" data-slats>
+          <img class="quotes__base" src="assets/img/client-portrait.webp" width="720" height="900" alt="Portrait of Marit Jansen" loading="lazy">
+        </div>
+
+        <div class="quotes__body">
+          <p class="label">(Kind words)</p>
+          <div class="quotes__list">
+            <blockquote class="quote is-active" data-img="assets/img/client-portrait.webp" data-alt="Portrait of Marit Jansen">
+              <p class="quote__text">“Orvane gave our hotels a voice you can recognise from across the street. Guests started photographing the signs before they photographed the rooms.”</p>
+              <footer class="quote__cite">
+                <span class="quote__name">Marit Jansen</span>
+                <span class="label">Founder, Atelier Nord Hotels</span>
+              </footer>
+            </blockquote>
+            <blockquote class="quote" data-img="assets/img/client-portrait-2.webp" data-alt="Portrait of Daan Verhoef" hidden>
+              <p class="quote__text">“They treated a three-day festival like a brand that has to live all year. The posters were stolen off the walls, which we decided to take as a compliment.”</p>
+              <footer class="quote__cite">
+                <span class="quote__name">Daan Verhoef</span>
+                <span class="label">Director, Tide Festival</span>
+              </footer>
+            </blockquote>
+            <blockquote class="quote" data-img="assets/img/client-portrait-3.webp" data-alt="Portrait of Lena Moreau" hidden>
+              <p class="quote__text">“We came with a smell and a story. We left with a box people keep after the bottle is empty, and an online shop that reads like a book.”</p>
+              <footer class="quote__cite">
+                <span class="quote__name">Lena Moreau</span>
+                <span class="label">Founder, Marée</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="quotes__nav">
+            <p class="quotes__count label" aria-live="polite"><span>01</span> / 03</p>
+            <div class="quotes__buttons">
+              <button class="round-btn" type="button" data-quote="-1" aria-label="Previous testimonial">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              </button>
+              <button class="round-btn" type="button" data-quote="1" aria-label="Next testimonial" data-magnetic>
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Latest articles -->
+      <section class="posts-wrap" aria-label="Latest articles">
+        <div class="section-head">
+          <h2 class="h2 js-split">From the <em>journal</em></h2>
+          <a class="link-line" href="journal.html">All articles</a>
+        </div>
+        <div class="posts">
+          <article class="post" data-reveal>
+            <a class="post__link" href="journal-post.html">
+              <div class="post__media">
+                <img src="assets/img/journal-sketchbook.webp" srcset="assets/img/journal-sketchbook-800.webp 800w, assets/img/journal-sketchbook.webp 1440w" sizes="(max-width: 700px) 100vw, 33vw" width="1440" height="960" alt="An open sketchbook with pencil logo sketches next to a cup of coffee" loading="lazy">
+              </div>
+              <p class="post__meta label"><span>Process</span><span>12 Oct 2026</span><span>6 min read</span></p>
+              <h3 class="post__title">Why we still start every identity on paper</h3>
+            </a>
+          </article>
+          <article class="post" data-reveal>
+            <a class="post__link" href="journal-post.html">
+              <div class="post__media">
+                <img src="assets/img/tide-poster.webp" srcset="assets/img/tide-poster-800.webp 800w, assets/img/tide-poster.webp 1440w" sizes="(max-width: 700px) 100vw, 33vw" width="1440" height="960" alt="A torn yellow and black Tide Festival poster on a brick wall" loading="lazy">
+              </div>
+              <p class="post__meta label"><span>Campaigns</span><span>28 Sep 2026</span><span>5 min read</span></p>
+              <h3 class="post__title">What a festival taught us about posters</h3>
+            </a>
+          </article>
+          <article class="post" data-reveal>
+            <a class="post__link" href="journal-post.html">
+              <div class="post__media">
+                <img src="assets/img/journal-riso.webp" srcset="assets/img/journal-riso-800.webp 800w, assets/img/journal-riso.webp 1440w" sizes="(max-width: 700px) 100vw, 33vw" width="1440" height="960" alt="Risograph prints in coral and violet drying on a line" loading="lazy">
+              </div>
+              <p class="post__meta label"><span>Studio life</span><span>9 Sep 2026</span><span>4 min read</span></p>
+              <h3 class="post__title">Inside the riso room</h3>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Call to action and footer -->
+    <footer class="site-footer" data-header="accent">
+      <div class="cta">
+        <p class="label">(Got a project?)</p>
+        <h2 class="visually-hidden">Let’s make it loud.</h2>
+      </div>
+      <div class="cta__marquee" aria-hidden="true">
+        <div class="cta__track" data-marquee>
+          <div class="marquee__group">
+            <span>Let’s make it <em>loud.</em></span>
+            <svg class="cta__star" viewBox="0 0 100 100"><path d="M50 0l9 38 41 12-41 12-9 38-9-38L0 50l41-12z" fill="currentColor"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="cta cta--bottom">
+        <div class="cta__actions">
+          <a class="cta__mail" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          <button class="btn btn--ink js-copy" type="button" data-copy="hello@orvane.studio" data-magnetic>
+            <span>Copy e-mail</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <p class="label">Studio</p>
+          <p>Deliplein 21<br>3072 AD Rotterdam<br>The Netherlands</p>
+        </div>
+        <div>
+          <p class="label">Follow</p>
+          <!-- Replace with the addresses of your own profiles -->
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/" class="link-line" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.behance.net/" class="link-line" target="_blank" rel="noopener">Behance</a></li>
+            <li><a href="https://www.linkedin.com/" class="link-line" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Local time</p>
+          <p><span class="js-clock" data-tz="Europe/Amsterdam">--:--</span> in Rotterdam</p>
+        </div>
+        <div class="footer-grid__top">
+          <button class="link-line js-top" type="button">Back to top ↑</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Orvane Studio</p>
+        <p>Privacy · Imprint</p>
+      </div>
+    </footer>
+
+    <p class="toast" role="status" aria-live="polite"></p>
+
+    <script src="assets/vendor/lenis/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+
+<!-- Mirrored from netmakers.pl/orvane/home-2.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:37 GMT -->
+</html>

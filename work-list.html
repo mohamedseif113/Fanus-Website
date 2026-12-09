@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  
+<!-- Mirrored from netmakers.pl/orvane/work-list.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:38 GMT -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Work index — Orvane</title>
+    <meta name="description" content="Every Orvane project in one list, with client, discipline and year.">
+    <meta name="author" content="Orvane Studio">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121019">
+    <!-- SEO: replace https://netmakers.pl/orvane/ with your own address (see Documentation > SEO) -->
+    <link rel="canonical" href="work-list.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="work-list.html">
+    <meta property="og:title" content="Work index — Orvane">
+    <meta property="og:description" content="Every Orvane project in one list, with client, discipline and year.">
+    <meta property="og:image" content="assets/img/tide-festival.webp">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/InstrumentSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/settings.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Page transition curtain -->
+    <div class="curtain" aria-hidden="true"></div>
+
+    <!-- Custom cursor (desktop, pointer devices only) -->
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__label"></span>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Orvane, home">
+        orvane<span class="logo__dot"></span>
+      </a>
+      <p class="site-header__note">Independent design studio, Rotterdam</p>
+      <div class="site-header__actions">
+        <a class="link-line" href="contact.html">Let’s talk</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-toggle__text">Menu</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Full-screen menu with the appearance panel -->
+    <div class="menu" id="menu" hidden>
+      <div class="menu__inner">
+        <nav class="menu__nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html"><span class="menu__num">01</span>Home</a></li>
+            <li><a href="work.html" aria-current="page"><span class="menu__num">02</span>Work</a></li>
+            <li><a href="studio.html"><span class="menu__num">03</span>Studio</a></li>
+            <li><a href="services.html"><span class="menu__num">04</span>Services</a></li>
+            <li><a href="journal.html"><span class="menu__num">05</span>Journal</a></li>
+            <li><a href="contact.html"><span class="menu__num">06</span>Contact</a></li>
+          </ul>
+        </nav>
+
+        <aside class="menu__side">
+          <div class="menu__block">
+            <p class="label">Homepages</p>
+            <ul class="menu__small">
+              <li><a href="index.html">Home — Studio</a></li>
+              <li><a href="home-2.html">Home — Showcase</a></li>
+              <li><a href="home-3.html">Home — Personal</a></li>
+            </ul>
+          </div>
+
+          <div class="menu__block appearance">
+            <p class="label" id="appearance-title">Appearance</p>
+            <div class="appearance__row" role="group" aria-labelledby="theme-label">
+              <span class="appearance__name" id="theme-label">Theme</span>
+              <div class="segmented">
+                <button type="button" data-set-theme="light">Light</button>
+                <button type="button" data-set-theme="dark">Dark</button>
+                <button type="button" data-set-theme="auto">Auto</button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="accent-label">
+              <span class="appearance__name" id="accent-label">Accent</span>
+              <div class="swatches">
+                <button type="button" data-set-accent="coral" aria-label="Coral"></button>
+                <button type="button" data-set-accent="lime" aria-label="Lime"></button>
+                <button type="button" data-set-accent="lilac" aria-label="Lilac"></button>
+                <button type="button" data-set-accent="rose" aria-label="Rose"></button>
+                <button type="button" data-set-accent="aqua" aria-label="Aqua"></button>
+                <button type="button" data-set-accent="gold" aria-label="Gold"></button>
+              </div>
+            </div>
+            <div class="appearance__row" role="group" aria-labelledby="motion-label">
+              <span class="appearance__name" id="motion-label">Motion</span>
+              <div class="segmented">
+                <button type="button" data-set-motion="on">On</button>
+                <button type="button" data-set-motion="off">Reduced</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu__block">
+            <p class="label">Say hello</p>
+            <a class="link-line" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- 1. Page title -->
+      <section class="page-hero">
+        <h1 class="page-title js-split">The <em>index</em></h1>
+        <div class="page-hero__row">
+          <p class="lead" data-reveal>Every project in one list. Point at a row to see it, click to read the full case.</p>
+          <a class="link-line" href="work.html">Back to the grid view</a>
+        </div>
+      </section>
+
+      <!-- 2. Project list with an image that follows the pointer -->
+      <section class="index" aria-label="All projects">
+        <div class="index-head" aria-hidden="true">
+          <span class="label">No.</span>
+          <span class="label">Project</span>
+          <span class="label">Disciplines</span>
+          <span class="label">Year</span>
+        </div>
+        <ul class="index-list">
+          <li data-follow="assets/img/kiln-ceramics.webp">
+            <a href="project-kiln.html">
+              <span class="index-list__num">01</span>
+              <span class="index-list__name">Kiln &amp; Co.</span>
+              <span class="index-list__services">Identity, Packaging, Print</span>
+              <span class="index-list__year">2026</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/halo-audio.webp">
+            <a href="project-halo.html">
+              <span class="index-list__num">02</span>
+              <span class="index-list__name">Halo Audio</span>
+              <span class="index-list__services">Product launch, Art direction, Website</span>
+              <span class="index-list__year">2025</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/tide-merch.webp">
+            <a href="project-tide.html">
+              <span class="index-list__num">03</span>
+              <span class="index-list__name">Tide Festival</span>
+              <span class="index-list__services">Campaign, Motion, Posters</span>
+              <span class="index-list__year">2024</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/maree-perfume-wide.webp">
+            <a href="project-maree.html">
+              <span class="index-list__num">04</span>
+              <span class="index-list__name">Marée</span>
+              <span class="index-list__services">Packaging, E-commerce, Copy</span>
+              <span class="index-list__year">2023</span>
+            </a>
+          </li>
+          <li data-follow="assets/img/atelier-hotel.webp">
+            <a href="project-atelier.html">
+              <span class="index-list__num">05</span>
+              <span class="index-list__name">Atelier Nord</span>
+              <span class="index-list__services">Wayfinding, Interiors, Signage</span>
+              <span class="index-list__year">2023</span>
+            </a>
+          </li>
+        </ul>
+        <div class="follower" aria-hidden="true"><img src="assets/img/kiln-ceramics.webp" width="720" height="900" alt=""></div>
+      </section>
+
+      <!-- 3. Disciplines band -->
+      <section class="marquee" aria-label="Disciplines" data-header="invert">
+        <div class="marquee__track" data-marquee>
+          <div class="marquee__group">
+            <span>Identity</span>
+            <img src="assets/img/dot-kiln-ceramics.webp" width="240" height="240" alt="" loading="lazy">
+            <span>Websites</span>
+            <img src="assets/img/dot-halo-audio.webp" width="240" height="240" alt="" loading="lazy">
+            <span>Film</span>
+            <img src="assets/img/dot-service-motion.webp" width="240" height="240" alt="" loading="lazy">
+            <span>Spaces</span>
+            <img src="assets/img/dot-maree-perfume.webp" width="240" height="240" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Call to action and footer -->
+    <footer class="site-footer" data-header="accent">
+      <div class="cta">
+        <p class="label">(Got a project?)</p>
+        <h2 class="visually-hidden">Let’s make it loud.</h2>
+      </div>
+      <div class="cta__marquee" aria-hidden="true">
+        <div class="cta__track" data-marquee>
+          <div class="marquee__group">
+            <span>Let’s make it <em>loud.</em></span>
+            <svg class="cta__star" viewBox="0 0 100 100"><path d="M50 0l9 38 41 12-41 12-9 38-9-38L0 50l41-12z" fill="currentColor"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="cta cta--bottom">
+        <div class="cta__actions">
+          <a class="cta__mail" href="mailto:hello@orvane.studio">hello@orvane.studio</a>
+          <button class="btn btn--ink js-copy" type="button" data-copy="hello@orvane.studio" data-magnetic>
+            <span>Copy e-mail</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <p class="label">Studio</p>
+          <p>Deliplein 21<br>3072 AD Rotterdam<br>The Netherlands</p>
+        </div>
+        <div>
+          <p class="label">Follow</p>
+          <!-- Replace with the addresses of your own profiles -->
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/" class="link-line" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.behance.net/" class="link-line" target="_blank" rel="noopener">Behance</a></li>
+            <li><a href="https://www.linkedin.com/" class="link-line" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Local time</p>
+          <p><span class="js-clock" data-tz="Europe/Amsterdam">--:--</span> in Rotterdam</p>
+        </div>
+        <div class="footer-grid__top">
+          <button class="link-line js-top" type="button">Back to top ↑</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Orvane Studio</p>
+        <p>Privacy · Imprint</p>
+      </div>
+    </footer>
+
+    <p class="toast" role="status" aria-live="polite"></p>
+
+    <script src="assets/vendor/lenis/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+
+<!-- Mirrored from netmakers.pl/orvane/work-list.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Dec 2026 09:42:38 GMT -->
+</html>
